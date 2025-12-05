@@ -1,0 +1,67 @@
+{
+  "personal": {
+    "first_name": "Rishab",
+    "last_name": "Kumar",
+    "email": "rishirishab1@gmail.com",
+    "phone": "9492958727",
+    "linkedin_url": "https://www.linkedin.com/in/rishab-kumar-13b70b17a/",
+    "github_url": "https://github.com/Rishab-Kumar09",
+    "location": "Austin, Texas",
+    "address": {
+      "street": "",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78749",
+      "country": "United States"
+    }
+  },
+  "resume": {
+    "default": "resume.pdf",
+    "tech": "resume.pdf",
+    "general": "resume.pdf"
+  },
+  "job_preferences": {
+    "titles": [
+      "AI First Developer",
+      "AI Software Engineer",
+      "Forward Deployed Engineer",
+      "Prompt Engineer",
+      "10X Engineer",
+      "Web Developer",
+      "Vibe Coder",
+      "Software Engineer",
+      "Python Developer",
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "experience_years": 2,
+    "salary_min": 100000,
+    "remote": true,
+    "visa_sponsorship_needed": false
+  },
+  "skills": {
+    "strong": ["Python", "JavaScript", "React", "AI", "Machine Learning", "Web Development"],
+    "familiar": ["SQL", "Node.js", "TypeScript"],
+    "none": ["Argus", "Yardi", "Real Estate", "Finance", "Accounting", "Healthcare"]
+  },
+  "common_answers": {
+    "years_of_experience": "2",
+    "willing_to_relocate": "Yes",
+    "authorized_to_work": "Yes",
+    "require_sponsorship": "No",
+    "need_sponsorship": "No",
+    "visa_sponsorship": "No",
+    "work_authorization": "Green Card",
+    "earliest_start_date": "2 weeks",
+    "salary_expectation": "100000"
+  },
+  "blacklist_companies": [
+    "Revature",
+    "Infosys",
+    "Wipro",
+    "TCS",
+    "Cognizant",
+    "Turing"
+  ]
+}
+

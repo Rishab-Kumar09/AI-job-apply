@@ -1,0 +1,14 @@
+# Copy this file to .env and fill in your values
+
+# AI Keys (required for job filtering)
+OPENAI_API_KEY=sk-your-openai-key-here
+GROK_API_KEY=your-grok-key-here
+
+# Job Search Settings
+JOB_TITLES=AI First Developer,AI Software Engineer,Prompt Engineer,Software Engineer,Full Stack Developer,Web Developer,Python Developer,Backend Developer
+JOB_LOCATION=United States
+REMOTE_ONLY=true
+
+# Daily Application Limits
+LINKEDIN_DAILY_LIMIT=25
+INDEED_DAILY_LIMIT=25

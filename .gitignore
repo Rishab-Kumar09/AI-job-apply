@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+*.env
+
+# Data folder (contains cookies, database, personal data)
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Chrome profile (contains personal data)
+chrome_bot_profile/
+
+# OS
+.DS_Store
+Thumbs.db
+

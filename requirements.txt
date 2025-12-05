@@ -1,0 +1,19 @@
+# Browser automation - Uses your Edge browser
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# PDF reading for resume
+PyPDF2==3.0.1
+
+# Database
+sqlalchemy==2.0.23
+
+# AI integration (free tier)
+openai==1.6.1
+httpx==0.26.0  # For Grok API calls
+
+# Utilities
+python-dotenv==1.0.0
+rich==13.7.0  # Beautiful terminal output
+pydantic==2.5.2  # Data validation
+
